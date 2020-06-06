@@ -2,6 +2,12 @@ A date or time pattern letter represents a date or time component, such as the d
 
 If you want to include normal words in some text that accepts date and time pattern letters, you must surround that text with single quotes, and the entirety of the text with double quotes.
 
+Pattern letters are usually repeated, as their number determines the exact presentation:
+
+- **Text:** If the number of pattern letters is 4 or more, the full form is used; otherwise a short or abbreviated form is used if available.
+
+- **Number:** The number of pattern letters is the minimum number of digits, and shorter numbers are zero-padded to this amount.
+
 ## List of Date and Time Pattern Letters
 | Letter | Date or Time Component | Presentation      | Examples                              |
 |--------|------------------------|-------------------|---------------------------------------|
