@@ -1,0 +1,1 @@
+Still need help? Talk to me on [Discord](https://discord.gg/VdCAUtm), or open an [Issue](https://github.com/MaxMaeder/DriveBackupV2/issues).
