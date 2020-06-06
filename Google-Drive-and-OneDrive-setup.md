@@ -3,7 +3,6 @@ To back up files on your server to Google Drive or OneDrive, you first need to l
 ## Linking your account
 ### Google Drive
 Simply run `/drivebackup linkaccount googledrive`.
-
 ### OneDrive
 Simply run `/drivebackup linkaccount onedrive`.
 
