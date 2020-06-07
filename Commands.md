@@ -2,7 +2,7 @@ To run a command in the list below, you must have the corresponding permission o
 
 ## Command List
 ### `/drivebackup v`
-Displays the plugin version.
+Displays the plugin version. Anyone can run this command.
 ### `/drivebackup linkaccount googledrive`
 Starts the [Google Drive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#google-drive).
 ### `/drivebackup linkaccount onedrive`
