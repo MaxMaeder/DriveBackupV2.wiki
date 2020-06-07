@@ -15,7 +15,7 @@ The file/folder path should be the path to the file/folder you want to backup,  
 To avoid overwriting data, `..` only affects the local current working directory.
 
 ### `format`
-The file name format is the backup's naming scheme, this should contain a timestamp. You can include a timestamp using date and time pattern letters. You can learn more about date and time pattern letters [here](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters).
+The file name format is the naming scheme of the zip file that will be created, this should contain a timestamp. You can include a timestamp using date and time pattern letters. You can learn more about date and time pattern letters [here](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters).
 
 ### `create`
 Whether to not create a zip backup for the specified path and instead back up a zip backup created by another plugin in the `backup-folder/path` folder.
