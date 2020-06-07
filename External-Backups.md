@@ -52,7 +52,7 @@ Each entry in the list of files/folders to backup should contain:
 Each path in the list of paths to files/folders to back up should be relative to the base file path
 
 ##### `blacklist`
-Excluding files in the backup is the same as described in [Specifying What To Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-To-Backup#blacklist).
+Excluding files in the backup is the same as described in [Specifying What to Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-to-Backup#blacklist).
 
 ### Settings specific to SFTP servers
 
