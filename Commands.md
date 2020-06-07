@@ -1,6 +1,6 @@
 To run a command in the list below, you must have the corresponding permission or be an OP on the Minecraft server.
 
-## Commands
+## Command List
 ### `/drivebackup v`
 Displays the plugin version.
 ### `/drivebackup linkaccount googledrive`
