@@ -30,3 +30,5 @@ Pattern letters are usually repeated, as their number determines the exact prese
 | S      | Millisecond            | Number            | 978                                   |
 | z      | Time zone              | General time zone | Pacific Standard Time; PST; GMT-08:00 |
 | Z      | Time zone              | RFC 822 time zone | -0800                                 |
+
+Taken from [docs.oracle.com](https://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html).
