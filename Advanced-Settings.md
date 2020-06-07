@@ -1,0 +1,23 @@
+The following settings don't usually need to be adjusted but are included for increased flexibility.
+
+## Settings
+
+### `metrics`
+Whether anonymous metrics should be enabled. Leaving this on helps us determine which features we should focus the most on.
+
+### `update-check`
+Whether the plugin should check for updates. When this is on, a message will be sent to all users with the `drivebackup.linkAccounts` permission and Minecraft server OPs in chat that there is an update available whenever they log in. This is on by default.
+
+### `suppress-errors` 
+Whether stack traces should be not be sent in the Minecraft server console when an error occurs. This is disabled by default.
+
+### `prefix-chat-messages`
+Whether to prefix public-facing messages with the plugin name. Leaving this on helps spread DriveBackupV2, so please think twice before you disable it.
+
+### `date-language`
+The language of the [date and time pattern letters](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters). The language should be in ISO 639-2 format. For a list of language codes, see [this](https://github.com/MaxMaeder/DriveBackupV2/wiki/Language-List).
+
+### `ftp-file-seperator`
+The file separator used by the remote FTP server.
+
+*I know its misspelled, will fix soon!*
