@@ -1,10 +1,10 @@
 Welcome to the DriveBackupV2 wiki!
-- [Google Drive and OneDrive setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup)
+- [Google Drive and OneDrive Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup)
 - [(S)FTP Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/(S)FTP-Setup)
 - [Command List](https://github.com/MaxMaeder/DriveBackupV2/wiki/Command-List)
 - [Permissions](https://github.com/MaxMaeder/DriveBackupV2/wiki/Permissions)
 - [Automatic Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/Automatic-Backups)
-- [Specifying What To Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-To-Backup)
+- [Specifying What to Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-To-Backup)
 - [External Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/External-Backups)
 - [Backup Storage](https://github.com/MaxMaeder/DriveBackupV2/wiki/Backup-Storage)
 - [Customizing Messages](https://github.com/MaxMaeder/DriveBackupV2/wiki/Customizing-Messages)
