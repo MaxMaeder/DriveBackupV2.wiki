@@ -509,3 +509,5 @@ Valid languages of the [date and time pattern letters](https://github.com/MaxMae
 | zun             |                | Zuni                                                                             |
 | zxx             |                | No linguistic content; Not applicable                                            |
 | zza             |                | Zaza; Dimili; Dimli; Kirdki; Kirmanjki; Zazaki                                   |
+
+Taken from [loc.gov](https://www.loc.gov/standards/iso639-2/php/code_list.php).
