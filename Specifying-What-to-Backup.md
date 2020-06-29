@@ -55,3 +55,5 @@ Replace the backup list with the following:
 In the text above, replace `"minecraftServer"` with the name of the folder your Minecraft server JAR is in. Don't include the names of parent folders.
 
 Also, replace `"backups"` with the value of the `dir` setting.
+
+If you're on Windows, you need to replace the forward slash in the `path` with a backslash.
