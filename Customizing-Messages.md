@@ -36,7 +36,7 @@ The format of the time/date represented by "%DATE" in the `next-schedule-backup`
 Default message: "hh:mm a EEE, MMM dd O".
 
 ### `auto-backups-disabled`
-> Since **1.3.0**
+> Since **v1.3.0**
 
 What to say to a player who requests the time/date of the next automatic backup, when no automatic backups are enabled.
 
