@@ -12,7 +12,7 @@ Starts the [Google Drive account linking process](https://github.com/MaxMaeder/D
 ### `/drivebackup linkaccount onedrive`
 Starts the [OneDrive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#onedrive).
 ### `/drivebackup nextbackup`
-> Since **1.3.0**
+> Since **v1.3.0**
 
 Gets the date/time of the next automatic backup. Anyone can run this command.
 ### `/drivebackup backup`
