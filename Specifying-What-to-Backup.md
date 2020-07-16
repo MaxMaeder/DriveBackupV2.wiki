@@ -1,5 +1,8 @@
 By default, DriveBackupV2 backs up the `world` and `plugins` folders inside the folder containing the Minecraft server jar. However, you can specify to backup any file/folder, inside or outside the folder containing the Minecraft server jar.
 
+## `backup-format-timezone`
+The timezone of the backup zip files' naming format. Don't know your timezone? Find it [here](https://www.timeanddate.com/time/map/). 
+
 ## `backup-list`
 The list of files/folders to back up.
 
