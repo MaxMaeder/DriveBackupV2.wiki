@@ -65,6 +65,8 @@ DriveBackupV2 can connect to SFTP servers that use both basic and public-key aut
 The passphrase to be used in conjunction with the key to authenticate with the server. Leave blank if not using public-key authentication or no passphrase required.
 
 ### Settings specific to MySQL servers
+> Since **v1.3.0**
+
 #### `ssl`
 Whether to connect to databases over a secure connection.
 
