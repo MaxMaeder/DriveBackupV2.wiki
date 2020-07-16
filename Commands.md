@@ -3,11 +3,17 @@ To run a command in the list below, you must have the corresponding permission o
 ## Command List
 ### `/drivebackup v`
 Displays the plugin version. Anyone can run this command.
+### `/drivebackup help`
+Displays a link to the DriveBackupV2 [Discord server](https://discord.gg/VdCAUtm) and this wiki. Anyone can run this command.
+### `/drivebackup reloadconfig`
+Reconfigures the plugin using the changes to the `config.yml`.
 ### `/drivebackup linkaccount googledrive`
 Starts the [Google Drive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#google-drive).
 ### `/drivebackup linkaccount onedrive`
 Starts the [OneDrive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#onedrive).
-### `/drivebackup reloadconfig`
-Reconfigures the plugin using the changes to the `config.yml`.
+### `/drivebackup nextbackup`
+> Since **1.3.0**
+
+Gets the date/time of the next automatic backup. Anyone can run this command.
 ### `/drivebackup backup`
 Manually runs a backup. This doesn't change when the next interval-based automatic backup will run.
