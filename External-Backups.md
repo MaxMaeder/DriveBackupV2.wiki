@@ -65,8 +65,19 @@ DriveBackupV2 can connect to SFTP servers that use both basic and public-key aut
 The passphrase to be used in conjunction with the key to authenticate with the server. Leave blank if not using public-key authentication or no passphrase required.
 
 ### Settings specific to MySQL servers
-#### `names`
-The list of the names of the databases to backup.
+#### `ssl`
+Whether to connect to databases over a secure connection.
+
+#### `databases`
+Each entry in the list of databases to backup should contain:
+- The name of the database
+- Tables to not include in the backup (optional)
+
+##### `name`
+The name of the database.
+
+##### `blacklist`
+A list of the names of the tables you don't want to include in the backup from this database.
 
 ### An example of including files from an external FTP server in the backup:
 ```yml
@@ -82,7 +93,7 @@ The list of the names of the databases to backup.
   - path: "folder2/folder3"
   - path: "folder2/folder4"
     blacklist:
-    - "folder5"
+    - "folder5/**"
 ```
 
 ### An example of including a database from an external MySQL server in the backup:
@@ -93,6 +104,9 @@ The list of the names of the databases to backup.
   password: 
   format: "'Backup-mysql-database-'yyyy-M-d--HH-mm'.zip'"
   type: "mysqlDatabase"
-  names: 
-  - "myDatabase"
+  ssl: true
+  databases: 
+  - name: "myDatabase"
+    blacklist:
+    - "myTable"
 ```
