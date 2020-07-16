@@ -1,7 +1,7 @@
 By default, DriveBackupV2 backs up the `world` and `plugins` folders inside the folder containing the Minecraft server jar. However, you can specify to backup any file/folder, inside or outside the folder containing the Minecraft server jar.
 
 ## `backup-format-timezone`
-> Since **1.3.0**
+> Since **v1.3.0**
 
 The timezone of the backup zip files' [naming format](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-to-Backup#format). Don't know your timezone? Find it [here](https://www.timeanddate.com/time/map/). 
 
@@ -26,13 +26,16 @@ The file name format is the naming scheme of the zip file that will be created, 
 Whether to not create a zip backup for the specified path and instead back up a zip backup created by another plugin in the `backup-folder/path` folder.
 
 ### `blacklist`
-Files/folders in the blacklist will not be included in the backup. An entry should be the path to the file/folder relative to the folder you want to backup, for example:
-```yml
-blacklist:
-- "dontbackup"
-- "thesefolders"
-- "orthisfile.txt"
-```
+> Works differently since **v1.3.0**
+
+Blacklisted files/folders will not be included in the backup. An entry should be a file glob.
+
+Examples of file globs:
+- `**/*.jar` will blacklist all files with the `jar` extension
+- `dynmap/**` will blacklist all files in the `dynmap` folder
+- `**/config.yml` will blacklist all files named `config.yml`
+
+To learn more about globbing, click [here](https://github.com/begin/globbing#what-is-globbing).
 
 ### An example of a backup list:
 ```yml
@@ -46,19 +49,14 @@ backup-list:
 ```
 
 ## How do you back up all of the files in the Minecraft server directory?
+> Works differently since **v1.3.0**
+
 Backing up all of the files in the folder containing the Minecraft server jar is possible, but not recommended. This is because the backups will contain files not needed to restore or rollback the Minecraft server, and the size of the backups will be increased significantly.
 
 Replace the backup list with the following:
 ```yml
-  - path: "../minecraftServer"
-    format: "'Backup-server-'yyyy-M-d--HH-mm'.zip'"
-    create: true
-    blacklist:
-    - "backups"
+backup-list:
+- path: "."
+  format: "'Backup-server-'yyyy-M-d--HH-mm'.zip'"
+  create: true
 ```
-
-In the text above, replace `"minecraftServer"` with the name of the folder your Minecraft server JAR is in. Don't include the names of parent folders.
-
-Also, replace `"backups"` with the value of the `dir` setting.
-
-If you're on Windows, you need to replace the forward slash in the `path` with a backslash.
