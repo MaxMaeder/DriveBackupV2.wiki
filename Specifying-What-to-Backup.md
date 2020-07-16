@@ -28,7 +28,7 @@ Whether to not create a zip backup for the specified path and instead back up a 
 ### `blacklist`
 > Works differently since **v1.3.0**
 
-Blacklisted files/folders will not be included in the backup. An entry should be a file glob.
+A list of file globs. Files/folders matching a glob will not be included in the backup. 
 
 Examples of file globs:
 - `**/*.jar` will blacklist all files with the `jar` extension
