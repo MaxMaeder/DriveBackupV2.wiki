@@ -9,11 +9,11 @@ Recommended holders: the server owner.
 Allows the holder to [reload the `config.yml`](https://github.com/MaxMaeder/DriveBackupV2/wiki/Command-List#drivebackup-reloadconfig).
 
 Recommended holders: the server owner.
-### `drivebackup.backup`
-Allows the holder to [manually run a backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Command-List#drivebackup-backup).
-
-Recommended holders: the server owner, admins.
 ### `drivebackup.getNextBackup`
 Allows the holder to [view the date/time of the next automatic backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands#drivebackup-nextbackup).
+
+Recommended holders: the server owner, admins.
+### `drivebackup.backup`
+Allows the holder to [manually run a backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Command-List#drivebackup-backup).
 
 Recommended holders: the server owner, admins.
