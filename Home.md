@@ -9,4 +9,5 @@ Welcome to the DriveBackupV2 wiki!
 - [Backup Storage](https://github.com/MaxMaeder/DriveBackupV2/wiki/Backup-Storage)
 - [Customizing Messages](https://github.com/MaxMaeder/DriveBackupV2/wiki/Customizing-Messages)
 - [Advanced Settings](https://github.com/MaxMaeder/DriveBackupV2/wiki/Advanced-Settings)
+- [Using the API](https://github.com/MaxMaeder/DriveBackupV2/wiki/Using-the-API)
 
