@@ -30,7 +30,7 @@ If your plugin can function without DriveBackupV2, add `DriveBackupV2` to the `s
 ```yml
 softdepend: [DriveBackupV2]
 ```
-Otherwise add it to the `depend` list, like so:
+Otherwise, add it to the `depend` list, like so:
 ```yml
 depend: [DriveBackupV2]
 ```
