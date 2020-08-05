@@ -1,5 +1,5 @@
 Customize the behavior of DriveBackupV2 using its powerful API. This guide assumes you have prior knowledge of how to create Bukkit plugins.
-> Since **v1.3.0**
+> Since **v1.3.2**
 
 ## Getting Started
 
