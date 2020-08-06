@@ -26,7 +26,7 @@ Under `<dependencies>`, add the following text:
 **Replace `PLUGIN_VERSION` with the version of DriveBackupV2 you have installed.**
 
 ### Updating the `plugin.yml`
-If your plugin can function without DriveBackupV2, add `DriveBackupV2` to the `softdepend` list, like so:
+If your plugin can function without DriveBackupV2, add `DriveBackupV2` to the `softdepend` list in your plugin's `plugin.yml`, like so:
 ```yml
 softdepend: [DriveBackupV2]
 ```
