@@ -47,6 +47,20 @@ backup-list:
   format: "'Backup-plugins-'yyyy-M-d--HH-mm'.zip'"
   create: true
 ```
+### An example of a backup list with a blacklist:
+```yml
+backup-list:
+- path: "world"
+  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  create: true
+- path: "plugins"
+  format: "'Backup-plugins-'yyyy-M-d--HH-mm'.zip'"
+  create: true
+  blacklist:
+  - "**/*.jar"
+  - "dynmap/**"
+  - "**/config.yml"
+```
 
 ## How do you back up all of the files in the Minecraft server directory?
 > Works differently since **v1.3.0**
