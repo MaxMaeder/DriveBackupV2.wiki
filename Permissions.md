@@ -13,6 +13,10 @@ Recommended holders: the server owner.
 Allows the holder to [view the date/time of the next automatic backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands#drivebackup-nextbackup).
 
 Recommended holders: the server owner, admins.
+### `drivebackup.getBackupStatus`
+Allows the holder to check the status of the currently running backup.
+
+Recommended holders: the server owner, admins.
 ### `drivebackup.backup`
 Allows the holder to [manually run a backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Command-List#drivebackup-backup).
 
