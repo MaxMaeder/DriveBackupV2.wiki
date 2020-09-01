@@ -14,6 +14,14 @@ Starts the [OneDrive account linking process](https://github.com/MaxMaeder/Drive
 ### `/drivebackup nextbackup`
 > Since **v1.3.0**
 
-Gets the date/time of the next automatic backup. Anyone can run this command.
+Gets the date/time of the next automatic backup.
+### `/drivebackup status`
+> Since **v1.3.4**
+
+Gets the status of the currently running backup.
 ### `/drivebackup backup`
 Manually runs a backup. This doesn't change when the next interval-based automatic backup will run.
+### `/drivebackup test ftp`
+> Since **v1.3.4**
+
+Tests the connection to the specified (S)FTP server.
