@@ -14,7 +14,7 @@ Allows the holder to [view the date/time of the next automatic backup](https://g
 
 Recommended holders: the server owner, admins.
 ### `drivebackup.getBackupStatus`
-Allows the holder to check the status of the currently running backup.
+Allows the holder to [check the status of the currently running backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands#drivebackup-status).
 
 Recommended holders: the server owner, admins.
 ### `drivebackup.backup`
