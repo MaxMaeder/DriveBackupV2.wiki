@@ -20,7 +20,5 @@ The default color of plugin messages. This should be a [Minecraft color code](ht
 ### `date-language`
 The language of the [date and time pattern letters](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters). The language should be in ISO 639-2 format. For a list of language codes, see [this](https://github.com/MaxMaeder/DriveBackupV2/wiki/Language-List).
 
-### `ftp-file-seperator`
+### `ftp-file-separator`
 The file separator used by the remote FTP server.
-
-*I know its misspelled, will fix soon!*
