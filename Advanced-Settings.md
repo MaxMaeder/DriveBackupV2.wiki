@@ -11,8 +11,11 @@ Whether the plugin should check for updates. When this is on, a message will be 
 ### `suppress-errors` 
 Whether stack traces should be not be sent in the Minecraft server console when an error occurs. This is disabled by default.
 
-### `prefix-chat-messages`
-Whether to prefix public-facing messages with the plugin name. Leaving this on helps spread DriveBackupV2, so please think twice before you disable it.
+### `message-prefix`
+The message to prefix all plugin messages with.
+
+### `default-message-color`
+The default color of plugin messages. This should be a [Minecraft color code](https://minecraft.gamepedia.com/Formatting_codes). Color codes in plugin messages will override this.
 
 ### `date-language`
 The language of the [date and time pattern letters](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters). The language should be in ISO 639-2 format. For a list of language codes, see [this](https://github.com/MaxMaeder/DriveBackupV2/wiki/Language-List).
