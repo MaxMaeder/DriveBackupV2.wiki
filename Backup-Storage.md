@@ -11,6 +11,10 @@ How many backups to keep remotely before deleting the oldest one. You can set th
 ### `local-keep-count`
 How many backups to keep locally before deleting the oldest one. You can set this to `-1` to disable automatic deletes. This is set to zero by default.
 
+### `zip-compression`
+> Since **v1.3.6**
+The compression level of the backup ZIP files. Typically, a higher compression level means a smaller file. You can set this between zero and nine, with nine being the highest compression level. Set this to `-1` to use the default.
+
 ### `dir`
 The path to the folder to save backups in locally. This should be relative to the folder containing the Minecraft server jar. This is set to `backups` by default.
 
