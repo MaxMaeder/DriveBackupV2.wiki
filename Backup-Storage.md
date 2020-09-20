@@ -13,6 +13,7 @@ How many backups to keep locally before deleting the oldest one. You can set thi
 
 ### `zip-compression`
 > Since **v1.3.6**
+
 The compression level of the backup ZIP files. Typically, a higher compression level means a smaller file. You can set this between zero and nine, with nine being the highest compression level. Set this to `-1` to use the default.
 
 ### `dir`
