@@ -70,7 +70,7 @@ Backing up all of the files in the folder containing the Minecraft server jar is
 Replace the backup list with the following:
 ```yml
 backup-list:
-- path: "."
+- path: .
   format: "'Backup-server-'yyyy-M-d--HH-mm'.zip'"
   create: true
 ```
