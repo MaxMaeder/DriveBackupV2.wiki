@@ -1,4 +1,5 @@
 [Google Drive and OneDrive Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-Setup)  
+[Dropbox Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Dropbox-Setup)  
 [(S)FTP Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/(S)FTP-Setup)  
 [Commands](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands)  
 [Permissions](https://github.com/MaxMaeder/DriveBackupV2/wiki/Permissions)  
