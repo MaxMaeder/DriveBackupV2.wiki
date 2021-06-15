@@ -7,10 +7,14 @@ Displays the plugin version. Anyone can run this command.
 Displays a link to the DriveBackupV2 [Discord server](https://discord.gg/VdCAUtm) and this wiki. Anyone can run this command.
 ### `/drivebackup reloadconfig`
 Reconfigures the plugin using the changes to the `config.yml`.
+### `/drivebackup debug`
+Generates a debug log.
 ### `/drivebackup linkaccount googledrive`
 Starts the [Google Drive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#google-drive).
 ### `/drivebackup linkaccount onedrive`
 Starts the [OneDrive account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-setup#onedrive).
+### `/drivebackup linkaccount dropbox`
+Starts the [Dropbox account linking process](https://github.com/MaxMaeder/DriveBackupV2/wiki/Dropbox-Setup).
 ### `/drivebackup nextbackup`
 > Since **v1.3.0**
 
