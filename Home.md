@@ -1,14 +1,31 @@
-Welcome to the DriveBackupV2 wiki!
-- [Google Drive and OneDrive Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Google-Drive-and-OneDrive-Setup)
-- [Dropbox Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Dropbox-Setup)
-- [(S)FTP Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/(S)FTP-Setup)
-- [Commands](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands)
-- [Permissions](https://github.com/MaxMaeder/DriveBackupV2/wiki/Permissions)
-- [Automatic Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/Automatic-Backups)
-- [Specifying What to Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-to-Backup)
-- [External Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/External-Backups)
-- [Backup Storage](https://github.com/MaxMaeder/DriveBackupV2/wiki/Backup-Storage)
-- [Customizing Messages](https://github.com/MaxMaeder/DriveBackupV2/wiki/Customizing-Messages)
-- [Advanced Settings](https://github.com/MaxMaeder/DriveBackupV2/wiki/Advanced-Settings)
-- [Using the API](https://github.com/MaxMaeder/DriveBackupV2/wiki/Using-the-API)
+<img width="150" height="150" src="logo.png">
 
+Welcome to the DriveBackupV2 wiki!
+
+DriveBackupV2 is a plugin that aims to provide an extra layer of security to your data by backing it up remotely. The plugin can be setup in as little as 3 simple steps which this wiki will guide you through.
+
+# Basic Setup
+
+__Installing__
+
+First of all, make sure you're running a supported Minecraft server platform. The plugin can run on any Bukkit powered server (Spigot/Paper/Tuinity etc) that runs 1.8+. If you're attempting to run this plugin on a forge server, it is possible by using hybrid servers such as Mohist.
+
+Download DriveBackupV2 from the [Bukkit project page](https://dev.bukkit.org/projects/drivebackupv2)
+
+__Account linking__
+
+In order to upload backups to cloud services, the plugin must be authenticated with those services. Find more info on how to do so on this page.
+
+__Automatic Backups__
+
+By default backups take place once an hour to change the delay interval or to make time-day schedules, [checkout this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Automatic-Backups.md)
+
+# Further Customization
+
+__Specifying what to backup__
+
+For most users, the default backup config is sufficent, where all worlds and plugins are saved. But some users may want to customize this which is easily done following [this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-to-Backup).
+
+# Even Further Customization
+
+All other config sections can be found along the sidebar and an example config can be referenced [here](https://github.com/MaxMaeder/DriveBackupV2/wiki/Example-Config.md).

@@ -1,3 +1,9 @@
+> Since **v1.5.0**
+
+All public-facing messages can now be customized in the intl.yml file. Strings encompassed with <> are placeholders which are replaced with infomation relevant to the message. Another user may have already translated all the messages into your language [here](https://github.com/MaxMaeder/DriveBackupV2/tree/master/translations).
+
+> Before **v1.5.0**
+
 All public-facing messages can be customized or disabled entirely.
 
 ## Messages
