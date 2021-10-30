@@ -87,7 +87,7 @@ A list of the names of the tables you don't want to include in the backup from t
   port: 21
   username: "Username"
   password: 
-  format: "'Backup-ftp-server-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-ftp-server-%FORMAT.zip"
   type: "ftpServer"
   base-dir: "server"
   backup-list: 
@@ -104,7 +104,7 @@ A list of the names of the tables you don't want to include in the backup from t
   port: 3306
   username: "Username"
   password: 
-  format: "'Backup-mysql-database-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-mysql-database-%FORMAT.zip"
   type: "mysqlDatabase"
   ssl: true
   databases: 

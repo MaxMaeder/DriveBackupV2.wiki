@@ -31,20 +31,20 @@ For example, this `backup-list` using globbing:
 ```yml
 backup-list:
 - glob: "world*"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 ```
 Would be equivalent to this `backup-list` using `path`:
 ```yml
 backup-list:
 - path: "world"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 - path: "world_nether"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 - path: "world_the_end"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 ```
 
@@ -67,20 +67,20 @@ To learn more about globbing, click [here](https://github.com/begin/globbing#wha
 ```yml
 backup-list:
 - path: "world"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 - path: "plugins"
-  format: "'Backup-plugins-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-plugins-%FORMAT.zip"
   create: true
 ```
 ### An example of a backup list with a blacklist:
 ```yml
 backup-list:
 - path: "world"
-  format: "'Backup-world-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-world-%FORMAT.zip"
   create: true
 - path: "plugins"
-  format: "'Backup-plugins-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-plugins-%FORMAT.zip"
   create: true
   blacklist:
   - "**/*.jar"
@@ -97,6 +97,6 @@ Replace the backup list with the following:
 ```yml
 backup-list:
 - path: .
-  format: "'Backup-server-'yyyy-M-d--HH-mm'.zip'"
+  format: "Backup-server-%FORMAT.zip"
   create: true
 ```
