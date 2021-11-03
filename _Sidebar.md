@@ -1,5 +1,6 @@
 [Linking cloud services](https://github.com/MaxMaeder/DriveBackupV2/wiki/Linking-cloud-services)   
-[(S)FTP Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/(S)FTP-Setup)   
+[(S)FTP Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/(S)FTP-Setup)
+[WebDAV Setup](https://github.com/MaxMaeder/DriveBackupV2/wiki/WebDAV-Setup)
 [Automatic Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/Automatic-Backups)   
 [Specifying what to Backup](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-what-to-Backup)   
 [Example Config](https://github.com/MaxMaeder/DriveBackupV2/wiki/Example-Config)   

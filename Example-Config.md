@@ -40,6 +40,11 @@ onedrive:
   enabled: false
 dropbox:
   enabled: false
+webdav:
+  enabled: false
+  hostname: "http://example.com/directory"
+  username: "Username"
+  password: "Password"
 ftp:
   enabled: false
   hostname: "ftp.example.com"
