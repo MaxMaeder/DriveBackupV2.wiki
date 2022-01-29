@@ -14,7 +14,7 @@ Download DriveBackupV2 from the [Bukkit project page](https://dev.bukkit.org/pro
 
 __Account linking__
 
-In order to upload backups to cloud services, the plugin must be authenticated with those services. Find more info on how to do so on this page.
+In order to upload backups to cloud services, the plugin must be authenticated with those services. Find more info on how to do so on [this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Linking-cloud-services).
 
 __Automatic Backups__
 
