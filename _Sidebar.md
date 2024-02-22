@@ -6,7 +6,7 @@
 [Example Config](https://github.com/MaxMaeder/DriveBackupV2/wiki/Example-Config)   
 [Commands](https://github.com/MaxMaeder/DriveBackupV2/wiki/Commands)   
 [Permissions](https://github.com/MaxMaeder/DriveBackupV2/wiki/Permissions)   
-[External Backups](https://github.com/MaxMaeder/DriveBackupV2/wiki/External-Backups)   
+[External Backups (SFTP / SQL)](https://github.com/MaxMaeder/DriveBackupV2/wiki/External-Backups-(SFTP---SQL))   
 [Backup Storage](https://github.com/MaxMaeder/DriveBackupV2/wiki/Backup-Storage)   
 [Customizing Messages](https://github.com/MaxMaeder/DriveBackupV2/wiki/Customizing-Messages)   
 [Advanced Settings](https://github.com/MaxMaeder/DriveBackupV2/wiki/Advanced-Settings)   
