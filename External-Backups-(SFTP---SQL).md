@@ -3,7 +3,7 @@ You can configure DriveBackupV2 to include files or MySQL databases from externa
 ## `external-backup-list`
 The list of things to include in the backup from external servers.
 
-An entry is comprised of:
+An entry consists of:
 - the hostname of the external server
 - the port
 - the username
