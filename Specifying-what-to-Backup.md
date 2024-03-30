@@ -24,6 +24,7 @@ To avoid overwriting data, `..` only affects the local current working directory
 
 ### `format`
 The file name format is the naming scheme of the zip file that will be created, this should contain a timestamp.
+The `%FORMAT` placeholder is a predefined time and date format of `yyyy-mm-dd--hh-mm`.
 You can include a timestamp using date and time pattern letters.
 You can learn more about date and time pattern letters [here](https://github.com/MaxMaeder/DriveBackupV2/wiki/Date-and-Time-Pattern-Letters).
 
@@ -33,12 +34,13 @@ You can learn more about date and time pattern letters [here](https://github.com
 Backs up all folders matching the file glob specified. When this setting is present, the `path` setting does not apply.
 Entries using the `glob` setting and entries using the `path` setting can be present in the same `backup-list`.
 It is important to note that each folder matching the specified file glob is still backed up in separate zip files.
+The `%NAME` placeholder in the `format` setting will be replaced with the name of the folder being backed up.
 
 For example, this `backup-list` using globbing:
 ```yml
 backup-list:
 - glob: "world*"
-  format: "Backup-world-%FORMAT.zip"
+  format: "Backup-%NAME-%FORMAT.zip"
   create: true
 ```
 Would be equivalent to this `backup-list` using `path`:
