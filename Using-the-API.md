@@ -42,6 +42,7 @@ import ratismal.drivebackup.DriveBackupApi;
 ```
 
 ## Methods
+
 ### `void beforeBackupStart(Callable<Boolean> callable)`
 Runs the specified `Callable` after a backup has been initiated (either manually using `/drivebackup backup` or the API, or automatically with scheduled or interval-based backups), but before the backup process has been started.
 

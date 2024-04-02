@@ -21,7 +21,7 @@ The port of the server.
 For FTP and FTPS servers, this is usually 21. For SFTP, this is usually 22. For MySQL, this is usually 3306.
 
 ### `username`
-The username to connect to the server under.
+The username to use to connect to the server.
 
 ### `password`
 The password to be used to authenticate with the server. Leave blank if no password required.

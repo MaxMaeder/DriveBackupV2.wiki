@@ -16,8 +16,7 @@ An entry consists of four things:
 - Files to not include in the backup (optional)
 
 ### `path`
-The file/folder path should be the path to the file/folder you want to backup,
-relative to the folder your server jar is in.
+The file/folder path should be the path to the file/folder you want to backup, relative to the folder your server jar is in.
 You can learn more about relative file paths [here](http://www.linux.com/training-tutorials/absolute-path-vs-relative-path-linuxunix/).
 
 To avoid overwriting data, `..` only affects the local current working directory.
@@ -43,6 +42,7 @@ backup-list:
   format: "Backup-%NAME-%FORMAT.zip"
   create: true
 ```
+
 Would be equivalent to this `backup-list` using `path`:
 ```yml
 backup-list:
@@ -58,7 +58,7 @@ backup-list:
 ```
 
 ### `create`
-Whether to not create a zip backup for the specified path and instead back up a zip backup created by another plugin in the `backup-folder/path` folder.
+Whether to or to not create a zip backup for the specified path and instead backup a zip file created by another plugin in the `backup-folder/path` folder.
 
 ### `blacklist`
 > Works differently since **v1.3.0**
@@ -71,6 +71,8 @@ Examples of file globs:
 - `**/config.yml` will blacklist all files named `config.yml`
 
 To learn more about globbing, click [here](https://github.com/begin/globbing#what-is-globbing).
+
+## Examples
 
 ### An example of a backup list:
 ```yml

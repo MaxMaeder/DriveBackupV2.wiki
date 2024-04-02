@@ -41,9 +41,10 @@ The day(s) to run the backup on should be a list comprised of one or more of the
 - All days: `everyday`
 
 #### `time`
-The time to run the backup should be in 24-hour format. If the time is before 10 o'clock, there must be a zero in front of the hour. 
+The time to run the backup should be in 24-hour format.
+If the hour or minute is less than 10, you must add a leading zero.
 
-For example: 03:00 (3 AM) or 13:00 (1 PM).
+For example, 03:00 (3 AM) or 13:00 (1 PM).
 
 #### An example of a backup schedule list:
 
@@ -62,4 +63,6 @@ backup-schedule-list:
 ## Other Automatic Backup Settings
 
 ### `backups-require-players`
-Whether automatic backups should be disabled if there hasn't been any new player activity since the last backup. This is on by default.
+Whether automatic backups should be disabled if there hasn't been any new player activity since the last backup.
+
+Default: `true`

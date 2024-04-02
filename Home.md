@@ -28,7 +28,7 @@ By default, backups take place once an hour to change the delay interval or to m
 
 __Specifying what to backup__
 
-For most users, the default backup config is sufficent,
+For most users, the default backup config is sufficient,
 where all standard minecraft worlds and the plugins folder are saved.
 But some users may want to customize this,
 which is easily done following [this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Specifying-What-to-Backup).
