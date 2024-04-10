@@ -20,5 +20,4 @@ Nextcloud has the following additional settings:
 
 ### `chunk-size`
 The size of the chunks to upload in bytes.
-The default is 20_000_000 (20MB)
-.
+The default is 20_000_000 (20MB).
