@@ -28,6 +28,10 @@ The language of the [date and time pattern letters](https://github.com/MaxMaeder
 The language should be in ISO 639-2 format.
 For a list of language codes, see [this](https://github.com/MaxMaeder/DriveBackupV2/wiki/Language-List).
 
+### `date-timezone`
+The timezone offset from UTC to use for date and time formatting.
+This should be in the format `±HH:MM`.
+
 ### `ftp-file-separator`
 The file separator used by the remote FTP server.
 

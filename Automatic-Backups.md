@@ -17,16 +17,6 @@ Schedule-based backups run at each specified day of the week/time combination.
 ### `scheduled-backups`
 Whether schedule-based backups are enabled. Enabling schedule-based backups will disable interval-based backups.
 
-### `schedule-timezone`
-The timezone the times in the schedule are in. Don't know your timezone? Find it [here](https://www.timeanddate.com/time/map/).
-
-Some examples:
-
-| Location      | Timezone |
-|---------------|----------|
-| Chicago, USA  | -05:00   |
-| Paris, France | +02:00   |
-
 ### `backup-schedule-list`
 The list of the days/times to run a backup.
 
@@ -43,6 +33,7 @@ The day(s) to run the backup on should be a list comprised of one or more of the
 #### `time`
 The time to run the backup should be in 24-hour format.
 If the hour or minute is less than 10, you must add a leading zero.
+To change the timezone, you can use date-timezone under advanced settings.
 
 For example, 03:00 (3 AM) or 13:00 (1 PM).
 
