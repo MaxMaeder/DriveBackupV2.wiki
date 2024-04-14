@@ -2,7 +2,8 @@
 
 Welcome to the DriveBackupV2 wiki!
 
-DriveBackupV2 is a plugin that aims to provide an extra layer of security to your data by backing it up remotely. The plugin can be setup in as little as 3 simple steps which this wiki will guide you through.
+DriveBackupV2 is a plugin that aims to provide an extra layer of security to your data by backing it up remotely.
+The plugin can be setup in as little as 3 simple steps which this wiki will guide you through.
 
 # Basic Setup
 
@@ -10,10 +11,14 @@ __Installing__
 
 First of all, make sure you're running a supported Minecraft server platform.
 The plugin can run on any Bukkit powered server (Spigot/Paper/Purpur etc.) that runs 1.8+.
-If you're attempting to run this plugin on a forge server,
-it is possible by using hybrid servers such as Mohist, but not recommended.
 
-Download DriveBackupV2 from the [Bukkit project page](https://dev.bukkit.org/projects/drivebackupv2)
+Download DriveBackupV2 from one of the following sources:
+
+- [GitHub Releases](https://github.com/MaxMaeder/DriveBackupV2/releases)
+- [Bukkit](https://dev.bukkit.org/projects/drivebackupv2)
+- [Spigot](https://www.spigotmc.org/resources/drivebackupv2.79519/)
+- [Modrinth](https://modrinth.com/plugin/drivebackupv2)
+- [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/drivebackupv2)
 
 __Account linking__
 

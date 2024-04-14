@@ -1,4 +1,5 @@
-A date or time pattern letter represents a date or time component, such as the day of week or hour of the day. The DriveBackupV2 docs state when text should or can contain date and time pattern letters. 
+A date or time pattern letter represents a date or time component, such as the day of week or hour of the day.
+The DriveBackupV2 docs state when text should or can contain date and time pattern letters. 
 
 If you want to include normal words in some text that accepts date and time pattern letters, you must surround that text with single quotes, and the entirety of the text with double quotes.
 
@@ -7,6 +8,10 @@ Pattern letters are usually repeated, as their number determines the exact prese
 - **Text:** If the number of pattern letters is 4 or more, the full form is used; otherwise a short or abbreviated form is used if available.
 
 - **Number:** The number of pattern letters is the minimum number of digits, and shorter numbers are zero-padded to this amount.
+
+## Shortcuts
+
+- `%FORMAT` for `yyyy-M-d--HH-mm` (e.g. `2021-7-4--13-30`)
 
 ## List of Date and Time Pattern Letters
 | Letter | Date or Time Component | Presentation      | Examples                              |

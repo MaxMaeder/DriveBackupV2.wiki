@@ -1,4 +1,5 @@
-DriveBackupV2 can be configured to back up to an S3 server. To use this type of backup, follow the configuration guide below.
+DriveBackupV2 can be configured to back up to an S3 server.
+To use this type of backup, follow the configuration guide below.
 
 ## Settings
 

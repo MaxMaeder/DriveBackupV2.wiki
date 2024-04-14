@@ -1,21 +1,23 @@
-DriveBackupV2 supports two types of automatic backups; interval-based backups and schedule-based backups. 
+DriveBackupV2 supports two types of automatic backups, interval-based backups, and schedule-based backups. 
 
 ## Interval-Based Automatic Backups
 Interval-based backups run at an interval and are on by default. 
 
 ### `delay`
-How often to run a backup (the interval), in minutes. By default, this is set to 60 minutes. 
-If 
+How often to run a backup (the interval), in minutes.
 
-Schedule-Based Automatic Backups are enabled, this setting will be ignored.
+If Schedule-Based Automatic Backups are enabled, this setting will be ignored.
 
 Set this to -1 to disable interval-based automatic backups.
 
+Default is `60`
+
 ## Schedule-Based Automatic Backups
-Schedule-based backups run at each specified day of the week/time combination.
+Schedule-based backups run at each specified day and time combination.
 
 ### `scheduled-backups`
-Whether schedule-based backups are enabled. Enabling schedule-based backups will disable interval-based backups.
+Whether schedule-based backups are enabled.
+Enabling schedule-based backups will disable interval-based backups.
 
 ### `backup-schedule-list`
 The list of the days/times to run a backup.
@@ -46,8 +48,7 @@ backup-schedule-list:
   - "wednesday"
   time: "05:00"
 - days: 
-  - "monday"
-  - "thursday"
+  - "everyday"
   time: "23:30"
 ```
 

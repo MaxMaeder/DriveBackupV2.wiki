@@ -5,13 +5,16 @@ To run a command in the list below, you must have the corresponding permission o
 ### `/drivebackup version`
 Shortcut: `/drivebackup v`
 
-Displays the plugin version. Anyone can run this command.
+Displays the plugin version.
+Anyone can run this command.
 
 ### `/drivebackup help`
-Displays a link to the DriveBackupV2 [Discord server](https://discord.gg/VdCAUtm) and this wiki. Anyone can run this command.
+Displays a link to the DriveBackupV2 [Discord server](https://discord.gg/VdCAUtm) and this wiki.
+Anyone can run this command.
 
 ### `/drivebackup commands`
-Displays a list of commands. Anyone can run this command.
+Displays a list of commands.
+Anyone can run this command.
 
 ### `/drivebackup reloadconfig`
 Reconfigures the plugin using the changes to the `config.yml`.
@@ -60,7 +63,8 @@ Gets the status of the currently running backup.
 Requires the `drivebackup.getBackupStatus` permission.
 
 ### `/drivebackup backup`
-Manually runs a backup. This doesn't affect the automatic backup schedule.
+Manually runs a backup.
+This doesn't affect the automatic backup schedule.
 
 Requires the `drivebackup.backup` permission.
 

@@ -1,4 +1,6 @@
-Customize the behavior of DriveBackupV2 using its powerful API. This guide assumes you have prior knowledge of how to create Bukkit plugins.
+Customize the behavior of DriveBackupV2 using its powerful API.
+This guide assumes you have prior knowledge of how to create Bukkit plugins.
+
 > Since **v1.3.2**
 
 ## Getting Started
@@ -36,7 +38,8 @@ depend: [DriveBackupV2]
 ```
 
 ### Importing the Class
-In addition to completing the above steps, you will need to import the `DriveBackupV2` class in order to use the API. Add the following text to the top of any files you plan on using the API in:
+In addition to completing the above steps, you will need to import the `DriveBackupV2` class in order to use the API.
+Add the following text to the top of any files you plan on using the API in:
 ```java
 import ratismal.drivebackup.DriveBackupApi;
 ```
@@ -56,13 +59,13 @@ If the `Callable` doesn't return in 10 seconds, the `Callable` will be ignored.
   - **callable** the `Callable`
 
 ### `void onBackupDone(Runnable runnable)`
-Runs the specified `Runnable` after a backup is successfully completed.
+Runs the specified `Runnable` in a new thread after a backup is successfully completed.
 
 - Parameters:
   - **runnable** the `Runnable`
 
 ### `void onBackupError(Runnable runnable)`
-Runs the specified `Runnable` after an error occurs during a backup.
+Runs the specified `Runnable` in a new thread after the backup system completes with an error.
 
 - Parameters:
   - **runnable** the `Runnable`

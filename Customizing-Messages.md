@@ -11,10 +11,14 @@ All public-facing messages can be customized or disabled entirely.
 ## Messages
 
 ### `send-in-chat`
-Whether public-facing messages should be enabled at all. If disabled, they will still be sent in the Minecraft server console. This is enabled by default.
+Whether public-facing messages should be enabled at all.
+If disabled, they will still be sent in the Minecraft server console.
+
+Default is `true`.
 
 ### `no-perm`
-What to say to a player who attempts to perform an action they don't have permission to do. This message will be sent regardless of whether `send-in-chat` is enabled.
+What to say to a player who attempts to perform an action they don't have permission to do.
+This message will be sent regardless of whether `send-in-chat` is enabled.
 
 Default message: "You don't have permission to do this!".
 

@@ -30,7 +30,8 @@ You can learn more about date and time pattern letters [here](https://github.com
 ### `glob`
 > Since v1.3.8
 
-Backs up all folders matching the file glob specified. When this setting is present, the `path` setting does not apply.
+Backs up all folders matching the file glob specified.
+When this setting is present, the `path` setting does not apply.
 Entries using the `glob` setting and entries using the `path` setting can be present in the same `backup-list`.
 It is important to note that each folder matching the specified file glob is still backed up in separate zip files.
 The `%NAME` placeholder in the `format` setting will be replaced with the name of the folder being backed up.
@@ -50,10 +51,10 @@ backup-list:
   format: "Backup-world-%FORMAT.zip"
   create: true
 - path: "world_nether"
-  format: "Backup-world-%FORMAT.zip"
+  format: "Backup-world_nether-%FORMAT.zip"
   create: true
 - path: "world_the_end"
-  format: "Backup-world-%FORMAT.zip"
+  format: "Backup-world_the_end-%FORMAT.zip"
   create: true
 ```
 
@@ -63,7 +64,8 @@ Whether to or to not create a zip backup for the specified path and instead back
 ### `blacklist`
 > Works differently since **v1.3.0**
 
-A list of file globs. Files/folders matching a glob will not be included in the backup. 
+A list of file globs.
+Files/folders matching a glob will not be included in the backup. 
 
 Examples of file globs:
 - `*.jar` will blacklist all files with the `jar` extension
