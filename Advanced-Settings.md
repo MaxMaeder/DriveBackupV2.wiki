@@ -41,7 +41,9 @@ Default is `en`.
 
 ### `date-timezone`
 The timezone offset from UTC to use for date and time formatting.
-This should be in the format `±HH:MM`.
+This should follow the format of either `±HH:MM` or `{Area}/{City}`.
+
+A full list of supported zones can be found on [this page](https://nodatime.org/TimeZones)
 
 Default is `-00:00`.
 
