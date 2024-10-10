@@ -8,10 +8,11 @@ How often to run a backup (the interval), in minutes.
 
 If Schedule-Based Automatic Backups are enabled, this setting will be ignored.
 
-Set this to -1 to disable interval-based automatic backups.
+Set this to `-1` to disable interval-based automatic backups.
 
 Default is `60`
 
+Valid values: `5` and above or `-1`
 ## Schedule-Based Automatic Backups
 Schedule-based backups run at each specified day and time combination.
 
