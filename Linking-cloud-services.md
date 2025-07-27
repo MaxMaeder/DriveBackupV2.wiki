@@ -3,9 +3,11 @@ To back up files on your server to any cloud service, you first need to link you
 ## Linking your account
 
 ### Google Drive
+
 Simply run `/drivebackup linkaccount googledrive`.
 
 ### OneDrive
+
 Simply run `/drivebackup linkaccount onedrive`.
 
 _Note that while the lifetime of the (onedrive) link is relatively long, in some cases it may expire or be revoked._
@@ -13,6 +15,7 @@ _Due to API limitations we do not have the means to warn in advance of that happ
 _If you get an error saying something like 'the grant is expired' 'user must sign in again' rerun the linking progress._
 
 ### Dropbox
+
 Simply run `/drivebackup linkaccount dropbox`.
 
 You will be prompted to go to the Authenticator and enter a code displayed in the server chat.

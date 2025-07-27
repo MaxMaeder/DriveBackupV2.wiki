@@ -11,11 +11,11 @@ disable-saving-during-backups: true
 
 scheduled-backups: true
 backup-schedule-list:
-- days: 
+- days:
   - "sunday"
   - "wednesday"
   time: "05:00"
-- days: 
+- days:
   - "everyday"
   time: "02:30"
 

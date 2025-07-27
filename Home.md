@@ -7,7 +7,7 @@ The plugin can be setup in as little as 3 simple steps which this wiki will guid
 
 # Basic Setup
 
-__Installing__
+## Installing
 
 First of all, make sure you're running a supported Minecraft server platform.
 The plugin can run on any Bukkit powered server (Spigot/Paper/Purpur etc.) that runs 1.8+.
@@ -20,18 +20,18 @@ Download DriveBackupV2 from one of the following sources:
 - [Modrinth](https://modrinth.com/plugin/drivebackupv2)
 - [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/drivebackupv2)
 
-__Account linking__
+## Account linking
 
 To upload backups to cloud services, the plugin must be authenticated with those services.
 Find more info on how to do so on [this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Linking-cloud-services).
 
-__Automatic Backups__
+## Automatic Backups
 
 By default, backups take place once an hour to change the delay interval or to make time-day schedules, [checkout this page](https://github.com/MaxMaeder/DriveBackupV2/wiki/Automatic-Backups.md)
 
 # Further Customization
 
-__Specifying what to backup__
+## Specifying what to backup
 
 For most users, the default backup config is sufficient,
 where all standard minecraft worlds and the plugins folder are saved.

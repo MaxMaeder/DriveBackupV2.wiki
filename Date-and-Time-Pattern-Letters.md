@@ -14,6 +14,7 @@ Pattern letters are usually repeated, as their number determines the exact prese
 - `%FORMAT` for `yyyy-M-d--HH-mm` (e.g. `2021-7-4--13-30`)
 
 ## List of Date and Time Pattern Letters
+
 | Letter | Date or Time Component | Presentation      | Examples                              |
 |--------|------------------------|-------------------|---------------------------------------|
 | G      | Era designator         | Text              | AD                                    |
